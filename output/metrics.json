@@ -1,0 +1,27 @@
+{
+  "weights_source": "torchvision IMAGENET1K_V2 (downloaded)",
+  "threshold": 0.37999999999999995,
+  "best_epoch": 7,
+  "test_metrics": {
+    "accuracy": 0.981203007518797,
+    "balanced_acc": 0.9737722657539083,
+    "precision": 0.9825783972125436,
+    "recall (sensitivity)": 0.9912126537785588,
+    "specificity": 0.9563318777292577,
+    "f1": 0.9868766404199475,
+    "mcc": 0.9538795728382915,
+    "roc_auc": 0.9986185831267603,
+    "pr_auc": 0.9994491710550018,
+    "TP": 564.0,
+    "FP": 10.0,
+    "TN": 219.0,
+    "FN": 5.0
+  },
+  "config": {
+    "img_size": 224,
+    "batch": 32,
+    "epochs": 12,
+    "lr": 0.0001,
+    "seed": 42
+  }
+}
