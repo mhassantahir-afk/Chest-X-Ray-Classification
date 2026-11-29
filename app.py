@@ -11,7 +11,7 @@ from torchvision import transforms as T
 
 # ------------------------------------------------------------------ config
 HERE = Path(__file__).parent
-WEIGHTS_PATH = HERE / "resnet50_pneumonia_best.pth"
+WEIGHTS_PATH = HERE / "output/resnet50_pneumonia_best.pth"
 METRICS_PATH = HERE / "metrics.json"          # optional: provides the tuned threshold
 CLASS_NAMES = ["NORMAL", "PNEUMONIA"]
 CACHE_SIZE, IMG_SIZE = 256, 224               # must match the training notebook
